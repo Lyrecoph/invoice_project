@@ -12,7 +12,7 @@
     "@chakra-ui/react": "^3.0.2",
     "@emotion/react": "^11.13.3",
     "@emotion/styled": "^11.13.0",
-    "axios": "^1.7.7",
+    "axios": "^1.16.0",
     "formik": "^2.4.6",
     "framer-motion": "^11.11.11",
     "next": "^15.0.2",
